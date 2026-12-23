@@ -59,8 +59,8 @@ jobs:
               "docker image prune -af --filter \"until=72h\" || true",
               "echo \"═══════════════════════════════════════\"",
               "echo \"✅ DEPLOYMENT_SUCCESS\"",
-              "echo \"🌐 Client: https://sse.sanjaykumarp.info\"",
-              "echo \"🌐 API: https://sseapi.sanjaykumarp.info\""
+              "echo \"🌐 Client: https://sse.sanjaykumarp.in\"",
+              "echo \"🌐 API: https://sseapi.sanjaykumarp.in\""
             ]' \
             --output text \
             --query 'Command.CommandId')
@@ -131,8 +131,8 @@ jobs:
           echo "**PR #${{ github.event.pull_request.number }}**: ${{ github.event.pull_request.title }}" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "**Deployed to:**" >> $GITHUB_STEP_SUMMARY
-          echo "- 🌐 Client: https://sse.sanjaykumarp.info" >> $GITHUB_STEP_SUMMARY
-          echo "- 🌐 API: https://sseapi.sanjaykumarp.info" >> $GITHUB_STEP_SUMMARY
+          echo "- 🌐 Client: https://sse.sanjaykumarp.in" >> $GITHUB_STEP_SUMMARY
+          echo "- 🌐 API: https://sseapi.sanjaykumarp.in" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "**Commit:** \`${{ github.sha }}\`" >> $GITHUB_STEP_SUMMARY
 

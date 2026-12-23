@@ -7,8 +7,8 @@ const PORT = process.env.PORT || 3000;
 app.use(cors({
   origin: [
     "http://localhost:3000", "http://localhost:5173", "http://localhost:8080",
-    "http://sse.sanjaykumarp.info", "http://sseapi.sanjaykumarp.info",
-    "https://sse.sanjaykumarp.info", "https://sseapi.sanjaykumarp.info",
+    "http://sse.sanjaykumarp.in", "http://sseapi.sanjaykumarp.in",
+    "https://sse.sanjaykumarp.in", "https://sseapi.sanjaykumarp.in",
   ],
   credentials: true,
 }));
